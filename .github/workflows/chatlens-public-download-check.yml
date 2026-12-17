@@ -132,6 +132,6 @@ jobs:
             exit 1
           fi
           unzip -tq ChatLensOCR-Windows-x64.zip
-          unzip -Z1 ChatLensOCR-Windows-x64.zip | grep -Eq '^ChatLensOCR_v[0-9]+[.][0-9]+[.][0-9]+[.]exe$'
+          unzip -Z1 ChatLensOCR-Windows-x64.zip | grep -Eq '^ChatLensOCR_v[0-9]+[.][0-9]+[.][0-9]+(-[A-Za-z0-9.]+)?[.]exe$'
           echo "Public full Windows ZIP GET, SHA256 and archive integrity: PASS"
           echo "Full public Windows ZIP body download, SHA256 digest and extraction integrity: PASS." >> "$GITHUB_STEP_SUMMARY"
