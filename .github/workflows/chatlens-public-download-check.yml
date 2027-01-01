@@ -23,7 +23,7 @@ jobs:
     env:
       REPOSITORY: SiwanHyun/ChatLensOCR-BETA
       BETA_TAG: chatlens-beta
-      APPROVED_TAG: chatlens-v0.5.12 # Update explicitly only after a new verified release.
+      APPROVED_TAG: chatlens-v0.5.13 # Update explicitly only after a new verified release.
       GH_API_TOKEN: ${{ github.token }}
     steps:
       - name: Verify published release metadata
